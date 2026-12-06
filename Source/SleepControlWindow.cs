@@ -71,6 +71,9 @@ namespace SleepControl
 
         private void UpdateStatus()
         {
+            GUIPropertyManager.SetProperty("#SleepControl.Active", SleepTimer.IsActive ? "true" : "false");
+            GUIPropertyManager.SetProperty("#SleepControl.Remaining", SleepTimer.RemainingSeconds.ToString());
+            GUIPropertyManager.SetProperty("#SleepControl.Action", settings.Action);
             if (SleepTimer.IsActive)
             {
                 int remaining = SleepTimer.RemainingSeconds;
