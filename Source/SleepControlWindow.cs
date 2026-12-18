@@ -105,6 +105,7 @@ namespace SleepControl
                 if (item != null && item.ItemId >= 0 && item.ItemId < Presets.Length)
                 {
                     SleepTimer.Start(Presets[item.ItemId], settings.Action);
+                    Log.Info("SleepControl: timer started ({0} minutes, action {1})", Presets[item.ItemId], settings.Action);
                     UpdateStatus();
                 }
                 return;
@@ -113,6 +114,7 @@ namespace SleepControl
             if (action.wID == MediaPortal.GUI.Library.Action.ActionType.ACTION_RECORD)
             {
                 SleepTimer.Cancel();
+                Log.Info("SleepControl: timer cancelled");
                 UpdateStatus();
                 return;
             }

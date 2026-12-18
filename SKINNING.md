@@ -4,9 +4,8 @@ The plugin loads `GUIGraphicsContext.Skin + "\SleepControl.xml"`.
 
 ## Installation strategy
 
-The MPE1 installs polished files for DefaultWideHD, Backdrop, Titan, Apollo and
-PureVisionHD 1080 (including the XMAS variant), and a generic fallback via
-`GenericSkinFile` into every other installed skin. Generic files use
+The MPE1 installs polished files for Backdrop, Titan and Apollo, and a generic
+fallback via `GenericSkinFile` into every other installed skin. Generic files use
 `NeverOverwrite`, so skin-specific files win.
 
 The generic fallback uses `font12`; missing fonts fall back to MediaPortal's

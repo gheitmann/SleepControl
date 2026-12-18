@@ -8,8 +8,8 @@ The release page provides an MPE1 (recommended) and a ZIP for manual install.
 
 1. Close MediaPortal.
 2. Copy `Plugins\Windows\SleepControl.dll` to `<MediaPortal>\plugins\windows\SleepControl.dll`.
-3. The MPE1 installs skin files for DefaultWideHD, Backdrop, Titan, Apollo and
-   PureVisionHD plus a generic fallback for every other installed skin.
+3. The MPE1 installs skin files for Backdrop, Titan and Apollo plus a generic
+   fallback for every other installed skin.
 4. Enable **SleepControl** in the MediaPortal plugins list.
 
 ## Keys
