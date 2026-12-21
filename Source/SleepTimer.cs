@@ -9,6 +9,7 @@ namespace SleepControl
     internal static class SleepTimer
     {
         private static System.Threading.Timer timer;
+        private static DateTime startTime;
         private static DateTime endTime;
         private static string pendingAction;
         private static bool active;
@@ -16,6 +17,16 @@ namespace SleepControl
         internal static bool IsActive
         {
             get { return active; }
+        }
+
+        internal static DateTime StartTimeLocal
+        {
+            get { return startTime.ToLocalTime(); }
+        }
+
+        internal static DateTime EndTimeLocal
+        {
+            get { return endTime.ToLocalTime(); }
         }
 
         internal static int RemainingSeconds
@@ -35,6 +46,7 @@ namespace SleepControl
         {
             Cancel();
             pendingAction = action;
+            startTime = DateTime.UtcNow;
             endTime = DateTime.UtcNow.AddMinutes(minutes);
             active = true;
             timer = new System.Threading.Timer(Tick, null, 1000, 1000);

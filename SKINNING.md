@@ -21,6 +21,24 @@ debug font. Bundled assets: `SleepControl_panel.png` and `SleepControl_focus.png
 - `4` `label` – header
 - `5` `label` – status/countdown
 
+## Skin properties
+
+Properties are also initialized when the plugin loads, before the window is opened:
+
+| Property | Value |
+|---|---|
+| `#SleepControl.Active` | `true` / `false` |
+| `#SleepControl.Remaining` | remaining seconds |
+| `#SleepControl.Action` | configured action (`Sleep`, `Hibernate`, `Shutdown`, `Restart`) |
+| `#SleepControl.Method` | configured action (legacy name) |
+| `#SleepControl.Counter` | `mm:ss` while active, empty otherwise |
+| `#SleepControl.Start` | start time `HH:mm` while active, empty otherwise |
+| `#SleepControl.End` | end time `HH:mm` while active, empty otherwise |
+| `#SleepControl.Text` | countdown text while active, empty otherwise |
+| `#SleepControl.Image` | empty |
+| `#SleepControl.Activity` | `Active` / `Inactive` |
+| `#SleepControl.Status` | `Timer active` / `No timer` |
+
 ## Customising
 
 Copy `Skins\Generic\SleepControl.xml` to the skin folder, adjust positions/fonts/textures,

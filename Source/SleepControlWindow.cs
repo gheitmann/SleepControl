@@ -29,7 +29,38 @@ namespace SleepControl
 
         public override bool Init()
         {
+            SleepControlSettings loaded = SleepControlSettings.Load();
+            settings = loaded;
+            PublishProperties(loaded);
             return Load(GUIGraphicsContext.Skin + @"\SleepControl.xml");
+        }
+
+        private static string CounterText(int seconds)
+        {
+            return (seconds / 60).ToString("00") + ":" + (seconds % 60).ToString("00");
+        }
+
+        private static void PublishProperties(SleepControlSettings config)
+        {
+            bool active = SleepTimer.IsActive;
+            string action = config == null ? "Sleep" : config.Action;
+            string counter = active ? CounterText(SleepTimer.RemainingSeconds) : "";
+            string start = active ? SleepTimer.StartTimeLocal.ToString("HH:mm") : "";
+            string end = active ? SleepTimer.EndTimeLocal.ToString("HH:mm") : "";
+            string status = active ? "Timer active" : "No timer";
+
+            GUIPropertyManager.SetProperty("#SleepControl.Active", active ? "true" : "false");
+            GUIPropertyManager.SetProperty("#SleepControl.Remaining", SleepTimer.RemainingSeconds.ToString());
+            GUIPropertyManager.SetProperty("#SleepControl.Action", action);
+            // Legacy/alternative property names used by existing skins.
+            GUIPropertyManager.SetProperty("#SleepControl.Method", action);
+            GUIPropertyManager.SetProperty("#SleepControl.Counter", counter);
+            GUIPropertyManager.SetProperty("#SleepControl.Start", start);
+            GUIPropertyManager.SetProperty("#SleepControl.End", end);
+            GUIPropertyManager.SetProperty("#SleepControl.Text", active ? counter : "");
+            GUIPropertyManager.SetProperty("#SleepControl.Image", "");
+            GUIPropertyManager.SetProperty("#SleepControl.Activity", active ? "Active" : "Inactive");
+            GUIPropertyManager.SetProperty("#SleepControl.Status", status);
         }
 
         protected override void OnPageLoad()
@@ -71,9 +102,7 @@ namespace SleepControl
 
         private void UpdateStatus()
         {
-            GUIPropertyManager.SetProperty("#SleepControl.Active", SleepTimer.IsActive ? "true" : "false");
-            GUIPropertyManager.SetProperty("#SleepControl.Remaining", SleepTimer.RemainingSeconds.ToString());
-            GUIPropertyManager.SetProperty("#SleepControl.Action", settings.Action);
+            PublishProperties(settings);
             if (SleepTimer.IsActive)
             {
                 int remaining = SleepTimer.RemainingSeconds;
