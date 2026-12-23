@@ -1,0 +1,399 @@
+{
+  "name": "SleepControl",
+  "id": "b7c3e1a5-4d2f-4a8b-9e60-1c5d7f2a8b43",
+  "version": [
+    1,
+    0,
+    4,
+    0
+  ],
+  "author": "Backdrop project",
+  "homepage": "https://github.com/gheitmann/SleepControl",
+  "forum_page": "https://github.com/gheitmann/SleepControl",
+  "description": "Default",
+  "release_date": "2026-12-23T00:00:00",
+  "files": [
+    {
+      "local": "dist/SleepControl.dll",
+      "dest": "%Plugins%\\Windows\\SleepControl.dll"
+    },
+    {
+      "local": "Skins/Apollo/SleepControl.xml",
+      "dest": "%Skin%\\Apollo\\SleepControl.xml"
+    },
+    {
+      "local": "Skins/Backdrop/SleepControl.xml",
+      "dest": "%Skin%\\Backdrop\\SleepControl.xml"
+    },
+    {
+      "local": "Skins/Titan/SleepControl.xml",
+      "dest": "%Skin%\\Titan\\SleepControl.xml"
+    },
+    {
+      "local": "Skins/Generic/SleepControl.xml",
+      "dest": "%Skin%\\[DEFAULT]\\SleepControl.xml",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\SleepControl_panel.png",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\SleepControl_focus.png",
+      "type": "GenericSkinFile",
+      "param": "Apollo,Backdrop,Titan",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/SleepControl.xml",
+      "dest": "%Skin%\\aMPed\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\aMPed\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/aMPed/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\aMPed\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/SleepControl.xml",
+      "dest": "%Skin%\\Ares\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Ares\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Ares/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Ares\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/SleepControl.xml",
+      "dest": "%Skin%\\Athena\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Athena\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Athena/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Athena\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/SleepControl.xml",
+      "dest": "%Skin%\\Avallanche\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Avallanche\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avallanche/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Avallanche\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/SleepControl.xml",
+      "dest": "%Skin%\\Avalon\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Avalon\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Avalon/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Avalon\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/SleepControl.xml",
+      "dest": "%Skin%\\Black & White 1080\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black & White 1080/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Black & White 1080\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/SleepControl.xml",
+      "dest": "%Skin%\\Black Glass\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Black Glass\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Black Glass/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Black Glass\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/SleepControl.xml",
+      "dest": "%Skin%\\CLR\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\CLR\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/CLR/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\CLR\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/SleepControl.xml",
+      "dest": "%Skin%\\DefaultWideHD\\SleepControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/DefaultWideHD/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\DefaultWideHD\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/SleepControl.xml",
+      "dest": "%Skin%\\Fidelity 1.4\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Fidelity 1.4/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Fidelity 1.4\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/SleepControl.xml",
+      "dest": "%Skin%\\Frames\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Frames\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Frames/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Frames\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/SleepControl.xml",
+      "dest": "%Skin%\\LCARS\\SleepControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\LCARS\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/LCARS/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\LCARS\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/SleepControl.xml",
+      "dest": "%Skin%\\Maya\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Maya\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Maya/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Maya\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/SleepControl.xml",
+      "dest": "%Skin%\\MayaHD\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\MayaHD\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/MayaHD/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\MayaHD\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/SleepControl.xml",
+      "dest": "%Skin%\\mustayaluca\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/mustayaluca/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\mustayaluca\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/SleepControl.xml",
+      "dest": "%Skin%\\PureVisionHD 1080\\SleepControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\PureVisionHD 1080\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/SleepControl.xml",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\SleepControl.xml",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/PureVisionHD 1080 XMAS 2026/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\PureVisionHD 1080 XMAS 2026\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/SleepControl.xml",
+      "dest": "%Skin%\\Reflex\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Reflex\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Reflex/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Reflex\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/SleepControl.xml",
+      "dest": "%Skin%\\StreamedMP\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/StreamedMP/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\StreamedMP\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/SleepControl.xml",
+      "dest": "%Skin%\\TITANIUS\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/TITANIUS/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\TITANIUS\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/SleepControl.xml",
+      "dest": "%Skin%\\Xface\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Xface\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xface/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Xface\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/SleepControl.xml",
+      "dest": "%Skin%\\XFactor\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\XFactor\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/XFactor/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\XFactor\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/SleepControl.xml",
+      "dest": "%Skin%\\Xtreme\\SleepControl.xml",
+      "update": "AlwaysOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/SleepControl_panel.png",
+      "dest": "%Skin%\\Xtreme\\Media\\SleepControl_panel.png",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Xtreme/Media/SleepControl_focus.png",
+      "dest": "%Skin%\\Xtreme\\Media\\SleepControl_focus.png",
+      "update": "NeverOverwrite"
+    }
+  ]
+}

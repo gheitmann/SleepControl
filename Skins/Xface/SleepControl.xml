@@ -1,0 +1,60 @@
+<window>
+  <!--Sleep Control for DefaultWideHD (1920x1080)-->
+  <id>3360</id>
+  <defaultcontrol>3</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <controls>
+    <control>
+      <description>background</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1366</width>
+      <height>768</height>
+      <texture>SleepControl_panel.png</texture>
+    </control>
+    <control>
+      <description>header</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>68</posX>
+      <posY>43</posY>
+      <width>1229</width>
+      <height>43</height>
+      <font>font12</font>
+      <textcolor>ffffffff</textcolor>
+      <align>left</align>
+      <label>Sleep Control</label>
+    </control>
+    <control>
+      <description>timer presets</description>
+      <type>listcontrol</type>
+      <id>3</id>
+      <posX>68</posX>
+      <posY>107</posY>
+      <width>711</width>
+      <height>370</height>
+      <font>font12</font>
+      <itemHeight>40</itemHeight>
+      <textXOff>11</textXOff>
+      <textureFocus>SleepControl_focus.png</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <scrollOffset>3</scrollOffset>
+      <unfocusedAlpha>190</unfocusedAlpha>
+    </control>
+    <control>
+      <description>status</description>
+      <type>label</type>
+      <id>5</id>
+      <posX>68</posX>
+      <posY>498</posY>
+      <width>1229</width>
+      <height>43</height>
+      <font>font12</font>
+      <textcolor>ffcccccc</textcolor>
+      <align>left</align>
+      <label>-</label>
+    </control>
+  </controls>
+</window>
