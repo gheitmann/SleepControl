@@ -4,15 +4,13 @@ The plugin loads `GUIGraphicsContext.Skin + "\SleepControl.xml"`.
 
 ## Installation strategy
 
-The MPE1 installs polished files for Backdrop, Titan and Apollo, per-skin
-layouts for all 26 selectable MediaPortal 1.39 skins (scaled from the generic
-layout to the skin reference resolution), and a generic fallback via
-`GenericSkinFile` into every other installed skin. Stock files on DefaultWideHD,
-LCARS, PureVisionHD 1080 and PureVisionHD 1080 XMAS 2026 are protected with
-`NeverOverwrite`; aMPed imports `aMPed.settings.xml`.
+The plugin package ships only the plugin DLL and no `%Skin%` files. The
+`SleepControl.xml` layouts are maintained by the skin projects; Titan,
+DefaultWideHD, Backdrop, Apollo and the other maintained MediaPortal 1.39 skins
+carry a layout.
 
-The generic fallback uses `font12`; missing fonts fall back to MediaPortal's
-debug font. Bundled assets: `SleepControl_panel.png` and `SleepControl_focus.png`.
+Maintained layouts reference `SleepControl_panel.png` and
+`SleepControl_focus.png` and use `font12`.
 
 ## Window ID
 
@@ -44,5 +42,6 @@ Properties are also initialized when the plugin loads, before the window is open
 
 ## Customising
 
-Copy `Skins\Generic\SleepControl.xml` to the skin folder, adjust positions/fonts/textures,
-and keep the control IDs and types unchanged.
+Start from the `SleepControl.xml` of a maintained skin project (or write a
+layout that follows the control contract above), adjust positions, fonts and
+textures, and keep the control IDs and types unchanged.

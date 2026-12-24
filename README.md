@@ -8,8 +8,8 @@ The release page provides an MPE1 (recommended) and a ZIP for manual install.
 
 1. Close MediaPortal.
 2. Copy `Plugins\Windows\SleepControl.dll` to `<MediaPortal>\plugins\windows\SleepControl.dll`.
-3. The MPE1 installs skin files for all 26 selectable 1.39 skins with a generic
-   fallback for other installed skins.
+3. Use a skin that provides `SleepControl.xml` (the maintained MediaPortal 1.39
+   skins do); the MPE1 installs only the plugin DLL.
 4. Enable **SleepControl** in the MediaPortal plugins list.
 
 ## Keys
@@ -21,8 +21,8 @@ The release page provides an MPE1 (recommended) and a ZIP for manual install.
 
 ## Skins
 
-See `SKINNING.md` for control IDs. The generic fallback uses bundled panel/focus
-PNGs and `font12`, so the plugin also runs on skins without a dedicated layout.
+See `SKINNING.md` for control IDs. The window layout is maintained by the
+skin projects; the plugin package ships no skin files.
 
 ## Build
 
